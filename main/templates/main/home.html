@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Django MVC App</title>
+</head>
+<body>
+    <h1>Welcome to My Django MVC App</h1>
+
+    {% for message in messages %}
+        <h3>{{ message.title }}</h3>
+        <p>{{ message.content }}</p>
+    {% empty %}
+        <p>No messages available</p>
+    {% endfor %}
+</body>
+</html>
